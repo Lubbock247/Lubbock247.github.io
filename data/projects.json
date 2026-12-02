@@ -1,25 +1,3 @@
 {
-  "projects": [
-    {
-      "number": 2,
-      "title": "Soulslike Project",
-      "description": "",
-      "closed": false,
-      "updatedAt": "2026-11-25T16:44:02Z",
-      "url": "https://github.com/users/Lubbock247/projects/2",
-      "items": 0,
-      "estados": {
-        "todo": 0,
-        "doing": 0,
-        "done": 0,
-        "none": 0
-      },
-      "opciones": [
-        "Todo",
-        "In Progress",
-        "Done"
-      ],
-      "tareas": []
-    }
-  ]
+  "projects": []
 }
